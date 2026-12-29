@@ -1,0 +1,51 @@
+.red {
+    color: red;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.color1 {
+    color: rgb(18, 231, 18);
+}
+
+.color2 {
+    color: rgb(48, 4, 131);
+}
+
+.color3 {
+    color: red;
+}
+
+.color4 {
+    color: green;
+}
+
+.xxsmall {
+    font-size: xx-small;
+}
+
+.xsmall {
+    font-size: x-small;
+}
+
+.small {
+    font-size: small;
+}
+
+.medium {
+    font-size: medium;
+}
+
+.large {
+    font-size: large;
+}
+
+.xlarge {
+    font-size: x-large;
+}
+
+.xxlarge {
+    font-size: xx-large;
+}
